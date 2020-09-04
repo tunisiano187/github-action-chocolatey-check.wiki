@@ -13,6 +13,7 @@ Check the folders for AU to avoid most errors the verifier and the validator are
 * Check for variables used by ketarin ( {{ }} )
 * Check if the required fields are set
 * Check urls validity
+* Check if the PackageSourceUrl finish by /
 * ... (To complete)
 
 ** The project is running in an ubuntu docker **
