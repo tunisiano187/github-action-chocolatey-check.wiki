@@ -14,6 +14,7 @@ Check the folders for AU to avoid most errors the verifier and the validator are
 * Check if the required fields are set
 * Check urls validity
 * Check if the PackageSourceUrl finish by /
+* Check if the <file> exists in the nuspec
 * ... (To complete)
 
 ** The project is running in an ubuntu docker **
